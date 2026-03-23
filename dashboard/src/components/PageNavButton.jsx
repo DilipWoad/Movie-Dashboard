@@ -33,12 +33,12 @@ const PageNavButton = ({
       overlay={renderNextTooltip}
     >
       <div
-        className={`d-flex justify-content-center align-items-center fw-bold fs-5 ${pageNumber === (moviesDetails.totalPages || 156) ? "text-muted opacity-50" : "text-dark cursor-pointer"}`}
+        className={`d-flex justify-content-center align-items-center fw-bold fs-5 ${pageNumber === (moviesDetails?.totalPages || 156) ? "text-muted opacity-50" : "text-dark cursor-pointer"}`}
         style={{
           width: "32px",
           height: "32px",
           cursor:
-            pageNumber === (moviesDetails.totalPages || 156)
+            pageNumber === (moviesDetails?.totalPages || 156)
               ? "default"
               : "pointer",
         }}
