@@ -25,11 +25,14 @@ function App() {
     }
   };
 
+  const handlePageSubmit=(e)=>{
+    e.preventDefault();
+    setPageNumber(inputPage);
+  }
+
   useEffect(() => {
     getMovies();
   }, [pageNumber]);
-
-  
 
   return (
     <>
@@ -173,7 +176,7 @@ function App() {
                     setPageNumber={setPageNumber}
                     setInputPage={setInputPage}
                   />
-                  <div className="d-flex align-items-center gap-2">
+                  <form onSubmit={handlePageSubmit} className="d-flex align-items-center gap-2">
                     <span className="text-muted" style={{ fontSize: "0.9rem" }}>
                       Page
                     </span>
@@ -189,7 +192,7 @@ function App() {
                     <span className="text-muted" style={{ fontSize: "0.9rem" }}>
                       of {moviesDetails?.totalPages || 156}
                     </span>
-                  </div>
+                  </form>
 
                   <PageNavButton
                     pageNumber={pageNumber}
