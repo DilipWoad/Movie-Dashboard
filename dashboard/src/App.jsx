@@ -28,7 +28,7 @@ function App() {
     getMovies();
   }, [pageNumber]);
 
-  if (!moviesDetails) return <div>Loading...</div>;
+  
 
   return (
     <>
@@ -149,14 +149,14 @@ function App() {
               <div className="p-3 border-bottom">
                 <h5 className="mb-0 fw-bold">Top Rated Movies Collection</h5>
               </div>
-              <div
+              {moviesDetails && <div
                 className="d-flex flex-wrap justify-content-between p-3 gap-3"
                 style={{ flex: 1 }}
               >
                 {moviesDetails.movies.map((movie) => (
                   <MovieCard key={movie._id} movie={movie} />
                 ))}
-              </div>
+              </div>}
               <div className="border-top d-flex justify-content-between align-items-center px-3 py-2">
                 <div style={{ flex: 1 }}></div>
                 <div
