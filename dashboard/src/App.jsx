@@ -183,10 +183,10 @@ function App() {
                       value={inputPage}
                       onChange={(e) => setInputPage(e.target.value)}
                       min={1}
-                      max={moviesDetails.totalPages || 156}
+                      max={moviesDetails?.totalPages || 156}
                     />
                     <span className="text-muted" style={{ fontSize: "0.9rem" }}>
-                      of {moviesDetails.totalPages || 156}
+                      of {moviesDetails?.totalPages || 156}
                     </span>
                   </div>
 
