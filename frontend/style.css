@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar-container{
+    background-color: cadetblue;
+    min-width:200px
+}
+.main-container{
+    background-color: brown;
+    flex:1
+}
+
+
+.header-container{
+    background-color: aqua;
+    display: flex;
+    padding: 20px;
+    justify-content:space-between;
+}
+.sidebar-heading{
+    background-color: coral;
+    padding: 20px;
+}
+
+
+.mainbody-container{
+    background-color: darkorange;
+    height: calc(100vh - 60px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px
+}
+
+.hero-container{
+    background-color: red;
+    flex: 1;
+}
+
+.movie-container{
+    background-color: yellowgreen;
+    flex: 2;
+}
